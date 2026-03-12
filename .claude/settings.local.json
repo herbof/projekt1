@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(npm install:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/filip/.bun/bin/**)",
+      "Bash(export PATH=\"$PATH:/usr/local/bin:/opt/homebrew/bin\"; node --version 2>/dev/null || echo \"Node not found\")",
+      "Bash(export PATH=$PATH:/usr/local/bin:/opt/homebrew/bin)",
+      "Read(//Applications/**)"
+    ]
+  }
+}

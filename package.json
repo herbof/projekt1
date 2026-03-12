@@ -1,0 +1,22 @@
+{
+  "name": "projekt1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "agents": "node --loader ts-node/esm src/run.ts",
+    "agents:build": "tsc --outDir dist/agents --rootDir src src/run.ts src/agents/*.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "prettier": "^3.3.1",
+    "vite": "^5.2.0",
+    "ts-node": "^10.9.2"
+  }
+}
